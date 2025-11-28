@@ -1,0 +1,43 @@
+# Build folders
+bin/
+obj/
+
+# User settings
+*.user
+*.rsuser
+*.suo
+*.userosscache
+
+# Logs
+*.log
+
+# Rider / VS Code / Visual Studio
+.idea/
+.vscode/
+*.swp
+*.sln.docstates
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker files
+Dockerfile*
+docker-compose*
+
+# Git
+.git/
+.gitignore
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Publish outputs
+publish/
+dist/
